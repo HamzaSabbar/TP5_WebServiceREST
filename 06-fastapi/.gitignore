@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+model.pkl
+banque/banque_model.pkl
+.env

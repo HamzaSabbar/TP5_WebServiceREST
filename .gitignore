@@ -1,0 +1,9 @@
+*.class
+bin/
+target/
+.idea/
+.vscode/
+.LCK*
+__pycache__/
+.venv/
+.env
